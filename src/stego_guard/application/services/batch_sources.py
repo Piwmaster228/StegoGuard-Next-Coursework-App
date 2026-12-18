@@ -57,8 +57,13 @@ def folder_entries(root, recursive, report, keep_going):
                         return
                     path = Path(entry.path)
                     relative = path.relative_to(root)
+                    is_image_path = path.suffix.casefold() in EXTENSIONS
                     try:
-                        info = entry.stat(follow_symlinks=False)
+                        if os.name == "nt" and is_image_path:
+                            # Windows DirEntry.stat reports zero device and inode numbers.
+                            info = path.lstat()
+                        else:
+                            info = entry.stat(follow_symlinks=False)
                     except OSError as exc:
                         report.issue(f"{relative}: {exc.strerror or 'ошибка доступа'}")
                         continue
@@ -66,7 +71,7 @@ def folder_entries(root, recursive, report, keep_going):
                         report.redirects += 1
                     elif recursive and stat.S_ISDIR(info.st_mode):
                         directories.append(path)
-                    elif stat.S_ISREG(info.st_mode) and path.suffix.casefold() in EXTENSIONS:
+                    elif stat.S_ISREG(info.st_mode) and is_image_path:
                         yield BatchItem(path, FileStamp.from_stat(info), relative)
         except OSError as exc:
             report.issue(f"{folder.relative_to(root)}: {exc.strerror or 'ошибка доступа к каталогу'}")

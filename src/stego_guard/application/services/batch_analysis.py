@@ -12,7 +12,7 @@ FATAL_CODES = {"artifact_invalid", "runtime_profile_mismatch", "model_load_error
                "detector_startup"}
 FATAL_MESSAGES = {
     "artifact_invalid": "Модель или её конфигурация не прошла проверку целостности.",
-    "runtime_profile_mismatch": "Среда выполнения не соответствует закреплённому профилю.",
+    "runtime_profile_mismatch": "Проверьте установку requirements.txt и запустите main.py через Python из .venv.",
     "model_load_error": "Ядро не смогло загрузить модель.",
     "detector_closed": "Экземпляр Detector завершил работу.",
     "detector_startup": "Не удалось инициализировать Detector. Проверьте окружение и артефакты.",
