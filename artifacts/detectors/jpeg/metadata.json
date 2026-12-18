@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "model_id": "UJ1/42",
+  "model_sha256": "e81215501c74f23f58b878016e8775b02af999545683e573de8a4397495004cb",
+  "feature_version": "jpeg_jrm_luminance.v1",
+  "decoder_profile": "jpeglib 1.0.2 / libjpeg 6b native luminance DCT + Sealwatch 2026.6 JRM",
+  "runtime": {
+    "python_minor": "3.11",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "sealwatch": "2026.6",
+      "jpeglib": "1.0.2"
+    }
+  },
+  "fit_scope": "NINJA and StegoAppDB JPEG; 338 Train pairs",
+  "limitations": [
+    "Research JPEG profile. A matching JPEG header does not establish source identity.",
+    "The simultaneous conservative JPEG working points lack calibration support.",
+    "The ensemble scores are uncalibrated; evaluation covered internal development cohorts."
+  ],
+  "modes": {
+    "standard": {
+      "point": "jpeg.vote.worst_domain.conservative_05",
+      "score_type": "fld_vote",
+      "target_fpr": 0.05,
+      "historical_status": "insufficient_calibration_support",
+      "unavailable_reason": "insufficient_calibration_support",
+      "calibration_support": "insufficient_calibration_support"
+    },
+    "research": {
+      "point": "jpeg.vote.common.empirical_05",
+      "score_type": "fld_vote",
+      "target_fpr": 0.05,
+      "historical_status": "estimated",
+      "unavailable_reason": null,
+      "calibration_support": "empirical_research"
+    },
+    "strict": {
+      "point": "jpeg.vote.worst_domain.conservative_01",
+      "score_type": "fld_vote",
+      "target_fpr": 0.01,
+      "historical_status": "insufficient_calibration_support",
+      "unavailable_reason": "strict_point_unavailable_insufficient_calibration",
+      "calibration_support": "insufficient_calibration_support"
+    }
+  },
+  "applicable_headers": [
+    [
+      "JCS_YCbCr",
+      3,
+      "4:2:0",
+      70,
+      "sequential"
+    ],
+    [
+      "JCS_YCbCr",
+      3,
+      "4:2:0",
+      80,
+      "sequential"
+    ],
+    [
+      "JCS_YCbCr",
+      3,
+      "4:2:0",
+      90,
+      "sequential"
+    ],
+    [
+      "JCS_YCbCr",
+      3,
+      "4:4:4",
+      90,
+      "sequential"
+    ]
+  ]
+}

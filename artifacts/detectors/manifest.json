@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "branches": {
+    "spatial": {
+      "model_id": "S2_main_seed42",
+      "files": {
+        "model.npz": {
+          "sha256": "6e5cba359d5fdef1d435ee3244494562bc5f9e6c628faa6f6b542c0e1eaae603",
+          "bytes": 352734
+        },
+        "feature_schema.json": {
+          "sha256": "c96697349a9b201938c09c447ecd55101e4bda3f9d40587f2c08eadad5bf043f",
+          "bytes": 2425
+        },
+        "metadata.json": {
+          "sha256": "0d21f6a31eb64ad1719348b0b5e7408872d9d2a6d7408409ba1fbd8a04677f77",
+          "bytes": 1704
+        },
+        "thresholds.json": {
+          "sha256": "7865e43282524fa87893fce062c71c7b313204a86b13321f9db248a9375f7c27",
+          "bytes": 1959
+        }
+      }
+    },
+    "jpeg": {
+      "model_id": "UJ1/42",
+      "files": {
+        "model.npz": {
+          "sha256": "e81215501c74f23f58b878016e8775b02af999545683e573de8a4397495004cb",
+          "bytes": 417798
+        },
+        "feature_schema.json": {
+          "sha256": "22b242698e20a569b6319b4829d8ad0e992348d3ca77fc8757949e6c0abf7961",
+          "bytes": 42651
+        },
+        "metadata.json": {
+          "sha256": "ffd186725955b9169aa1de4cf27ec7a1d65a1f61f7064116869669c047b67266",
+          "bytes": 2147
+        },
+        "thresholds.json": {
+          "sha256": "0e5b2142fbdde0c7f7a308e0ea723c98290362ce3be2044f04a25d2244ad2b62",
+          "bytes": 4615
+        }
+      }
+    }
+  }
+}

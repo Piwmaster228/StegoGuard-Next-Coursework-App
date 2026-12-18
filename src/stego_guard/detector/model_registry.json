@@ -1,0 +1,1112 @@
+{
+  "schema_version": 1,
+  "formats": {
+    "PNG": "spatial",
+    "JPEG": "jpeg"
+  },
+  "routing": {
+    "spatial": "S2_main_seed42",
+    "jpeg": "UJ1/42"
+  },
+  "models": {
+    "S2_main_seed42": {
+      "model_id": "S2_main_seed42",
+      "branch": "spatial",
+      "candidate_status": "main_candidate",
+      "source_export": "runs/training/s741-spatial/models/S2_main_seed42.npz",
+      "model": {
+        "sha256": "6e5cba359d5fdef1d435ee3244494562bc5f9e6c628faa6f6b542c0e1eaae603",
+        "bytes": 352734
+      },
+      "numeric_metadata": {
+        "version": "spatial_statistical_pilot.v1",
+        "model_id": "S2",
+        "training_scale": "main",
+        "seed": 42,
+        "input_width": 12753,
+        "train_arm": "mixed",
+        "learners": 101,
+        "d_sub": 200,
+        "schema_sha256": "6db9abaeac865ec62ca7e867d7889eed6e66137dfe63465b7222a77e1b42fff9"
+      },
+      "feature_count": 3302,
+      "feature_version": "srmq1.sealwatch_2026_6_rust.v1",
+      "feature_schema": {
+        "sha256": "c96697349a9b201938c09c447ecd55101e4bda3f9d40587f2c08eadad5bf043f",
+        "bytes": 2425
+      },
+      "feature_order": "insertion_order_then_c_order_float32",
+      "decoder_profile": "Pillow 13.0.0 native PNG L, uint8 512x512 + Sealwatch 2026.6 Rust SRMQ1",
+      "supported_parameters": {
+        "format": "PNG",
+        "mode": "L",
+        "bit_depth": 8,
+        "width": 512,
+        "height": 512,
+        "frames": 1
+      },
+      "runtime": {
+        "python_minor": "3.11",
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.17.1",
+          "pillow": "13.0.0",
+          "sealwatch": "2026.6"
+        }
+      },
+      "fit_scope": "Pentimento grayscale PNG, HILL/HUGO; 6790 Train pairs",
+      "limitations": [
+        "The source is unverified. Historical support covers Pentimento grayscale PNG with HILL/HUGO.",
+        "Sensitivity was low for HILL and HUGO at 0.05 bpp on internal Evaluation.",
+        "The ensemble scores are uncalibrated; the working points are preliminary."
+      ],
+      "history": {
+        "report": "reports/training/stage_7_4_1/report.md",
+        "fit_manifest_sha256": "a17f0f648fbeddd1d65d676b778966cfdb1bebd624258bb5a42fa9781a818f34",
+        "plan_sha256": "87e41d6d5fb2d480655f21b859e960a8f8e02111e3994d299789b9d43047f878",
+        "schema_source": "reports/training/stage_7_4_1/feature_schema.json"
+      },
+      "historical_thresholds": {
+        "path": "reports/training/stage_7_4_1/calibration_thresholds.json",
+        "sha256": "4039d178cac6e73ae1977ca91be51d03b078b04272feb9729aa2ae07043711bb",
+        "bytes": 33743
+      },
+      "historical_working_points": {
+        "fld_vote/empirical_05": {
+          "threshold": 0.8613861386138614,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/conservative_05": {
+          "threshold": 1.0000000000000002,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_score_range",
+          "target_fpr": 0.05
+        },
+        "fld_vote/empirical_01": {
+          "threshold": 1.0000000000000002,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_score_range",
+          "target_fpr": 0.01
+        },
+        "fld_vote/conservative_01": {
+          "threshold": 1.0000000000000002,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_score_range",
+          "target_fpr": 0.01
+        },
+        "fld_margin/empirical_05": {
+          "threshold": 0.42690029126747975,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/conservative_05": {
+          "threshold": 0.7655759369989491,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/empirical_01": {
+          "threshold": 1.5142332208402713,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/conservative_01": {
+          "threshold": 2.8399584179207764,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_on_calibration",
+          "target_fpr": 0.01
+        }
+      },
+      "deployment_metadata": {
+        "schema_version": 1,
+        "model_id": "S2_main_seed42",
+        "model_sha256": "6e5cba359d5fdef1d435ee3244494562bc5f9e6c628faa6f6b542c0e1eaae603",
+        "feature_version": "srmq1.sealwatch_2026_6_rust.v1",
+        "decoder_profile": "Pillow 13.0.0 native PNG L, uint8 512x512 + Sealwatch 2026.6 Rust SRMQ1",
+        "runtime": {
+          "python_minor": "3.11",
+          "packages": {
+            "numpy": "2.4.6",
+            "scipy": "1.17.1",
+            "pillow": "13.0.0",
+            "sealwatch": "2026.6"
+          }
+        },
+        "fit_scope": "Pentimento grayscale PNG, HILL/HUGO; 6790 Train pairs",
+        "limitations": [
+          "The source is unverified. Historical support covers Pentimento grayscale PNG with HILL/HUGO.",
+          "Sensitivity was low for HILL and HUGO at 0.05 bpp on internal Evaluation.",
+          "The ensemble scores are uncalibrated; the working points are preliminary."
+        ],
+        "modes": {
+          "standard": {
+            "point": "spatial.margin.conservative_05",
+            "score_type": "fld_margin",
+            "target_fpr": 0.05,
+            "historical_status": "estimated",
+            "unavailable_reason": null,
+            "calibration_support": "conditional_conservative"
+          },
+          "research": {
+            "point": "spatial.vote.empirical_05",
+            "score_type": "fld_vote",
+            "target_fpr": 0.05,
+            "historical_status": "estimated",
+            "unavailable_reason": null,
+            "calibration_support": "empirical_research"
+          },
+          "strict": {
+            "point": "spatial.margin.conservative_01",
+            "score_type": "fld_margin",
+            "target_fpr": 0.01,
+            "historical_status": "degenerate_on_calibration",
+            "unavailable_reason": "strict_point_unavailable_zero_evaluation_tp",
+            "calibration_support": "no_useful_strict_point"
+          }
+        },
+        "applicable_headers": []
+      },
+      "deployment_files": {
+        "model.npz": {
+          "sha256": "6e5cba359d5fdef1d435ee3244494562bc5f9e6c628faa6f6b542c0e1eaae603",
+          "bytes": 352734
+        },
+        "feature_schema.json": {
+          "sha256": "c96697349a9b201938c09c447ecd55101e4bda3f9d40587f2c08eadad5bf043f",
+          "bytes": 2425
+        },
+        "metadata.json": {
+          "sha256": "0d21f6a31eb64ad1719348b0b5e7408872d9d2a6d7408409ba1fbd8a04677f77",
+          "bytes": 1704
+        },
+        "thresholds.json": {
+          "sha256": "7865e43282524fa87893fce062c71c7b313204a86b13321f9db248a9375f7c27",
+          "bytes": 1959
+        }
+      }
+    },
+    "UJ1/42": {
+      "model_id": "UJ1/42",
+      "branch": "jpeg",
+      "candidate_status": "research_candidate",
+      "source_export": "runs/training/s733-jpeg/models/UJ1_seed42.npz",
+      "model": {
+        "sha256": "e81215501c74f23f58b878016e8775b02af999545683e573de8a4397495004cb",
+        "bytes": 417798
+      },
+      "numeric_metadata": {
+        "version": "jpeg_mobile_pilot.v1",
+        "model": "UJ1",
+        "input_width": 11255,
+        "learners": 101,
+        "feature_version": "jpeg_jrm_luminance.v1",
+        "schema_sha256": "9bd1c0f8233f21ce082476d5fb9aeaf33d36068ab54413c0a76beda14d154551",
+        "feature_fingerprint": "8b3d94a02a392fab773dd1df23edfa5644fb97889df3927b87ef37e97cc2767e",
+        "decoder": {
+          "jpeglib": "1.0.2",
+          "libjpeg": "6b",
+          "sealwatch": "2026.6",
+          "geometry": "native size, J0 complete blocks, J1 native blocks, J2 IDCT cropped to JPEG dimensions"
+        },
+        "fit_manifest_sha256": "6962e3f5d35bdcd789862cbb6622e12bf2295034b4e73b801e5f7bb25d59ebf1",
+        "seed": 42,
+        "parameter": 200,
+        "d_sub": 200
+      },
+      "feature_count": 11255,
+      "feature_version": "jpeg_jrm_luminance.v1",
+      "feature_schema": {
+        "sha256": "22b242698e20a569b6319b4829d8ad0e992348d3ca77fc8757949e6c0abf7961",
+        "bytes": 42651
+      },
+      "feature_order": "insertion_order_then_c_order_float32",
+      "decoder_profile": "jpeglib 1.0.2 / libjpeg 6b native luminance DCT + Sealwatch 2026.6 JRM",
+      "supported_parameters": {
+        "format": "JPEG",
+        "bit_depth": 8,
+        "colorspaces": [
+          "JCS_GRAYSCALE",
+          "JCS_YCbCr"
+        ],
+        "min_dimension": 24,
+        "max_pixels": 16000000
+      },
+      "runtime": {
+        "python_minor": "3.11",
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.17.1",
+          "pillow": "13.0.0",
+          "sealwatch": "2026.6",
+          "jpeglib": "1.0.2"
+        }
+      },
+      "fit_scope": "NINJA and StegoAppDB JPEG; 338 Train pairs",
+      "limitations": [
+        "Research JPEG profile. A matching JPEG header does not establish source identity.",
+        "The simultaneous conservative JPEG working points lack calibration support.",
+        "The ensemble scores are uncalibrated; evaluation covered internal development cohorts."
+      ],
+      "history": {
+        "report": "reports/training/stage_7_4_2/report.md",
+        "fit_manifest_sha256": "6962e3f5d35bdcd789862cbb6622e12bf2295034b4e73b801e5f7bb25d59ebf1",
+        "freeze": "runs/training/s733-jpeg/J1_frozen.json",
+        "schema_source": "reports/training/stage_7_4_2/export_bundles.json"
+      },
+      "historical_thresholds": {
+        "path": "runs/training/s733-jpeg/models/UJ1_seed42_thresholds.json",
+        "sha256": "6f843e27585563ab49e79b9fef32b7d533c86c65b0e3ac2a3495c13051dc746f",
+        "bytes": 35048
+      },
+      "historical_working_points": {
+        "fld_vote/common/empirical_05": {
+          "threshold": 0.38613861386138615,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/common/conservative_05": {
+          "threshold": 0.4257425742574258,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/common/empirical_01": {
+          "threshold": 0.6039603960396039,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_vote/common/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_vote/ninja/empirical_05": {
+          "threshold": 0.40594059405940597,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/ninja/conservative_05": {
+          "threshold": 0.603960396039604,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/ninja/empirical_01": {
+          "threshold": 0.6633663366336634,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_vote/ninja/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_vote/stegoappdb/empirical_05": {
+          "threshold": 0.2079207920792079,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/stegoappdb/conservative_05": {
+          "threshold": 0.4257425742574258,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/stegoappdb/empirical_01": {
+          "threshold": 0.44554455445544555,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_vote/stegoappdb/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_vote/worst_domain_threshold/empirical_05": {
+          "threshold": 0.40594059405940597,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/worst_domain_threshold/empirical_01": {
+          "threshold": 0.6633663366336634,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_vote/worst_domain_threshold/conservative_05": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.05
+        },
+        "fld_vote/worst_domain_threshold/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_margin/common/empirical_05": {
+          "threshold": 3.1409311228395222,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/common/conservative_05": {
+          "threshold": 10.806008968497515,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/common/empirical_01": {
+          "threshold": 12.831222526901076,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/common/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_margin/ninja/empirical_05": {
+          "threshold": 7.692329530204929,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/ninja/conservative_05": {
+          "threshold": 31.956968530448247,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/ninja/empirical_01": {
+          "threshold": 35.832153683419456,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/ninja/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_margin/stegoappdb/empirical_05": {
+          "threshold": 0.8110468402191681,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/stegoappdb/conservative_05": {
+          "threshold": 2.423417788973627,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/stegoappdb/empirical_01": {
+          "threshold": 2.4687088792536978,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/stegoappdb/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_margin/worst_domain_threshold/empirical_05": {
+          "threshold": 7.692329530204929,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/worst_domain_threshold/empirical_01": {
+          "threshold": 35.832153683419456,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/worst_domain_threshold/conservative_05": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.05
+        },
+        "fld_margin/worst_domain_threshold/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        }
+      },
+      "deployment_metadata": {
+        "schema_version": 1,
+        "model_id": "UJ1/42",
+        "model_sha256": "e81215501c74f23f58b878016e8775b02af999545683e573de8a4397495004cb",
+        "feature_version": "jpeg_jrm_luminance.v1",
+        "decoder_profile": "jpeglib 1.0.2 / libjpeg 6b native luminance DCT + Sealwatch 2026.6 JRM",
+        "runtime": {
+          "python_minor": "3.11",
+          "packages": {
+            "numpy": "2.4.6",
+            "scipy": "1.17.1",
+            "pillow": "13.0.0",
+            "sealwatch": "2026.6",
+            "jpeglib": "1.0.2"
+          }
+        },
+        "fit_scope": "NINJA and StegoAppDB JPEG; 338 Train pairs",
+        "limitations": [
+          "Research JPEG profile. A matching JPEG header does not establish source identity.",
+          "The simultaneous conservative JPEG working points lack calibration support.",
+          "The ensemble scores are uncalibrated; evaluation covered internal development cohorts."
+        ],
+        "modes": {
+          "standard": {
+            "point": "jpeg.vote.worst_domain.conservative_05",
+            "score_type": "fld_vote",
+            "target_fpr": 0.05,
+            "historical_status": "insufficient_calibration_support",
+            "unavailable_reason": "insufficient_calibration_support",
+            "calibration_support": "insufficient_calibration_support"
+          },
+          "research": {
+            "point": "jpeg.vote.common.empirical_05",
+            "score_type": "fld_vote",
+            "target_fpr": 0.05,
+            "historical_status": "estimated",
+            "unavailable_reason": null,
+            "calibration_support": "empirical_research"
+          },
+          "strict": {
+            "point": "jpeg.vote.worst_domain.conservative_01",
+            "score_type": "fld_vote",
+            "target_fpr": 0.01,
+            "historical_status": "insufficient_calibration_support",
+            "unavailable_reason": "strict_point_unavailable_insufficient_calibration",
+            "calibration_support": "insufficient_calibration_support"
+          }
+        },
+        "applicable_headers": [
+          [
+            "JCS_YCbCr",
+            3,
+            "4:2:0",
+            70,
+            "sequential"
+          ],
+          [
+            "JCS_YCbCr",
+            3,
+            "4:2:0",
+            80,
+            "sequential"
+          ],
+          [
+            "JCS_YCbCr",
+            3,
+            "4:2:0",
+            90,
+            "sequential"
+          ],
+          [
+            "JCS_YCbCr",
+            3,
+            "4:4:4",
+            90,
+            "sequential"
+          ]
+        ]
+      },
+      "deployment_files": {
+        "model.npz": {
+          "sha256": "e81215501c74f23f58b878016e8775b02af999545683e573de8a4397495004cb",
+          "bytes": 417798
+        },
+        "feature_schema.json": {
+          "sha256": "22b242698e20a569b6319b4829d8ad0e992348d3ca77fc8757949e6c0abf7961",
+          "bytes": 42651
+        },
+        "metadata.json": {
+          "sha256": "ffd186725955b9169aa1de4cf27ec7a1d65a1f61f7064116869669c047b67266",
+          "bytes": 2147
+        },
+        "thresholds.json": {
+          "sha256": "0e5b2142fbdde0c7f7a308e0ea723c98290362ce3be2044f04a25d2244ad2b62",
+          "bytes": 4615
+        }
+      }
+    },
+    "S1_main_seed42": {
+      "model_id": "S1_main_seed42",
+      "branch": "spatial",
+      "candidate_status": "scientific_reference",
+      "source_export": "runs/training/s741-spatial/models/S1_main_seed42.npz",
+      "model": {
+        "sha256": "e7753af0fd7f89f5f146903bc042e5a731f2aa6cfbd8e519a88d9d7f3ba22df2",
+        "bytes": 428342
+      },
+      "numeric_metadata": {
+        "version": "spatial_statistical_pilot.v1",
+        "model_id": "S1",
+        "training_scale": "main",
+        "seed": 42,
+        "input_width": 12753,
+        "train_arm": "mixed",
+        "learners": 101,
+        "d_sub": 200,
+        "schema_sha256": "6db9abaeac865ec62ca7e867d7889eed6e66137dfe63465b7222a77e1b42fff9"
+      },
+      "feature_count": 12753,
+      "feature_version": "srmq1.sealwatch_2026_6_rust.v1",
+      "feature_schema": {
+        "sha256": "c7d8251b88042a2326365ba0a55401e0bc65d77ec9f9297303f8182042af0a62",
+        "bytes": 2088
+      },
+      "feature_order": "insertion_order_then_c_order_float32",
+      "decoder_profile": "Pillow 13.0.0 native PNG L, uint8 512x512 + Sealwatch 2026.6 Rust SRMQ1",
+      "supported_parameters": {
+        "format": "PNG",
+        "mode": "L",
+        "bit_depth": 8,
+        "width": 512,
+        "height": 512,
+        "frames": 1
+      },
+      "runtime": {
+        "python_minor": "3.11",
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.17.1",
+          "pillow": "13.0.0",
+          "sealwatch": "2026.6"
+        }
+      },
+      "fit_scope": "Pentimento grayscale PNG, HILL/HUGO; 6790 Train pairs",
+      "limitations": [
+        "The source is unverified. Historical support covers Pentimento grayscale PNG with HILL/HUGO.",
+        "Sensitivity was low for HILL and HUGO at 0.05 bpp on internal Evaluation.",
+        "The ensemble scores are uncalibrated; the working points are preliminary."
+      ],
+      "history": {
+        "report": "reports/training/stage_7_4_1/report.md",
+        "fit_manifest_sha256": "a17f0f648fbeddd1d65d676b778966cfdb1bebd624258bb5a42fa9781a818f34",
+        "plan_sha256": "87e41d6d5fb2d480655f21b859e960a8f8e02111e3994d299789b9d43047f878",
+        "schema_source": "reports/training/stage_7_4_1/feature_schema.json"
+      },
+      "historical_thresholds": {
+        "path": "reports/training/stage_7_4_1/calibration_thresholds.json",
+        "sha256": "4039d178cac6e73ae1977ca91be51d03b078b04272feb9729aa2ae07043711bb",
+        "bytes": 33743
+      },
+      "historical_working_points": {
+        "fld_vote/empirical_05": {
+          "threshold": 0.8415841584158416,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/conservative_05": {
+          "threshold": 1.0000000000000002,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_score_range",
+          "target_fpr": 0.05
+        },
+        "fld_vote/empirical_01": {
+          "threshold": 1.0000000000000002,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_score_range",
+          "target_fpr": 0.01
+        },
+        "fld_vote/conservative_01": {
+          "threshold": 1.0000000000000002,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_score_range",
+          "target_fpr": 0.01
+        },
+        "fld_margin/empirical_05": {
+          "threshold": 0.3810393895468827,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/conservative_05": {
+          "threshold": 0.8026460166068579,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/empirical_01": {
+          "threshold": 1.4884222802903457,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/conservative_01": {
+          "threshold": 3.52270975867193,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "degenerate_on_calibration",
+          "target_fpr": 0.01
+        }
+      }
+    },
+    "ninja/J1": {
+      "model_id": "ninja/J1",
+      "branch": "jpeg",
+      "candidate_status": "specialized_research",
+      "source_export": "runs/training/s732-jpeg/models/ninja_J1_primary.npz",
+      "model": {
+        "sha256": "4b1827b8b53f6e247f64bfbbf36a9ca51d3a58bd9011d3649c18bf53c632e5d6",
+        "bytes": 174402
+      },
+      "numeric_metadata": {
+        "version": "jpeg_mobile_pilot.v1",
+        "input_width": 11255,
+        "source": "ninja",
+        "model": "J1",
+        "schema_sha256": "9bd1c0f8233f21ce082476d5fb9aeaf33d36068ab54413c0a76beda14d154551",
+        "feature_fingerprint": "8b3d94a02a392fab773dd1df23edfa5644fb97889df3927b87ef37e97cc2767e",
+        "feature_version": "jpeg_jrm_luminance.v1",
+        "learners": 101,
+        "seed": 42,
+        "parameter": 50,
+        "d_sub": 50
+      },
+      "feature_count": 11255,
+      "feature_version": "jpeg_jrm_luminance.v1",
+      "feature_schema": {
+        "sha256": "22b242698e20a569b6319b4829d8ad0e992348d3ca77fc8757949e6c0abf7961",
+        "bytes": 42651
+      },
+      "feature_order": "insertion_order_then_c_order_float32",
+      "decoder_profile": "jpeglib 1.0.2 / libjpeg 6b native luminance DCT + Sealwatch 2026.6 JRM",
+      "supported_parameters": {
+        "format": "JPEG",
+        "bit_depth": 8,
+        "colorspaces": [
+          "JCS_GRAYSCALE",
+          "JCS_YCbCr"
+        ],
+        "min_dimension": 24,
+        "max_pixels": 16000000,
+        "evaluated_source": "ninja",
+        "evaluated_ijg_qf": [
+          70,
+          80,
+          90
+        ]
+      },
+      "runtime": {
+        "python_minor": "3.11",
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.17.1",
+          "pillow": "13.0.0",
+          "sealwatch": "2026.6",
+          "jpeglib": "1.0.2"
+        }
+      },
+      "fit_scope": "ninja specialized JPEG",
+      "limitations": [
+        "Research JPEG profile. A matching JPEG header does not establish source identity.",
+        "The simultaneous conservative JPEG working points lack calibration support.",
+        "The ensemble scores are uncalibrated; evaluation covered internal development cohorts."
+      ],
+      "history": {
+        "report": "reports/training/stage_7_3_2/report.md",
+        "freeze": "runs/training/s732-jpeg/ninja_J1_frozen.json",
+        "schema_source": "reports/training/stage_7_4_2/export_bundles.json"
+      },
+      "historical_thresholds": {
+        "path": "reports/training/stage_7_3_2/calibration_thresholds.json",
+        "sha256": "582640db2d33b77a59d4e0d07f57462389c6c039ad737878b0d2e1fad5921c0d",
+        "bytes": 109978
+      },
+      "historical_working_points": {
+        "fld_vote/empirical_05": {
+          "threshold": 0.44554455445544555,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/conservative_05": {
+          "threshold": 0.5247524752475249,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/empirical_01": {
+          "threshold": 0.5841584158415841,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_vote/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_margin/empirical_05": {
+          "threshold": 0.3357154546223153,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/conservative_05": {
+          "threshold": 0.8312916954553093,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/empirical_01": {
+          "threshold": 1.1194944569925351,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        }
+      }
+    },
+    "stegoappdb/J1": {
+      "model_id": "stegoappdb/J1",
+      "branch": "jpeg",
+      "candidate_status": "specialized_research",
+      "source_export": "runs/training/s732-jpeg/models/stegoappdb_J1_primary.npz",
+      "model": {
+        "sha256": "1ff55aa538c9b75fb28a941b6bbe00623a10554ed841b8a1b38ef5355b953786",
+        "bytes": 255230
+      },
+      "numeric_metadata": {
+        "version": "jpeg_mobile_pilot.v1",
+        "input_width": 11255,
+        "source": "stegoappdb",
+        "model": "J1",
+        "schema_sha256": "9bd1c0f8233f21ce082476d5fb9aeaf33d36068ab54413c0a76beda14d154551",
+        "feature_fingerprint": "8b3d94a02a392fab773dd1df23edfa5644fb97889df3927b87ef37e97cc2767e",
+        "feature_version": "jpeg_jrm_luminance.v1",
+        "learners": 101,
+        "seed": 42,
+        "parameter": 100,
+        "d_sub": 100
+      },
+      "feature_count": 11255,
+      "feature_version": "jpeg_jrm_luminance.v1",
+      "feature_schema": {
+        "sha256": "22b242698e20a569b6319b4829d8ad0e992348d3ca77fc8757949e6c0abf7961",
+        "bytes": 42651
+      },
+      "feature_order": "insertion_order_then_c_order_float32",
+      "decoder_profile": "jpeglib 1.0.2 / libjpeg 6b native luminance DCT + Sealwatch 2026.6 JRM",
+      "supported_parameters": {
+        "format": "JPEG",
+        "bit_depth": 8,
+        "colorspaces": [
+          "JCS_GRAYSCALE",
+          "JCS_YCbCr"
+        ],
+        "min_dimension": 24,
+        "max_pixels": 16000000,
+        "evaluated_source": "stegoappdb",
+        "evaluated_ijg_qf": [
+          90
+        ]
+      },
+      "runtime": {
+        "python_minor": "3.11",
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.17.1",
+          "pillow": "13.0.0",
+          "sealwatch": "2026.6",
+          "jpeglib": "1.0.2"
+        }
+      },
+      "fit_scope": "stegoappdb specialized JPEG",
+      "limitations": [
+        "Research JPEG profile. A matching JPEG header does not establish source identity.",
+        "The simultaneous conservative JPEG working points lack calibration support.",
+        "The ensemble scores are uncalibrated; evaluation covered internal development cohorts."
+      ],
+      "history": {
+        "report": "reports/training/stage_7_3_2/report.md",
+        "freeze": "runs/training/s732-jpeg/stegoappdb_J1_frozen.json",
+        "schema_source": "reports/training/stage_7_4_2/export_bundles.json"
+      },
+      "historical_thresholds": {
+        "path": "reports/training/stage_7_3_2/calibration_thresholds.json",
+        "sha256": "582640db2d33b77a59d4e0d07f57462389c6c039ad737878b0d2e1fad5921c0d",
+        "bytes": 109978
+      },
+      "historical_working_points": {
+        "fld_vote/empirical_05": {
+          "threshold": 0.0891089108910891,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/conservative_05": {
+          "threshold": 0.2673267326732674,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/empirical_01": {
+          "threshold": 0.3069306930693069,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_vote/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_margin/empirical_05": {
+          "threshold": 0.1826761511636521,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/conservative_05": {
+          "threshold": 2.05593847304229,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/empirical_01": {
+          "threshold": 2.24205372105009,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        }
+      }
+    },
+    "stegoappdb/J2": {
+      "model_id": "stegoappdb/J2",
+      "branch": "jpeg",
+      "candidate_status": "specialized_research",
+      "source_export": "runs/training/s732-jpeg/models/stegoappdb_J2_primary.npz",
+      "model": {
+        "sha256": "79d9fdf5c6f7e77a37ee262333aa3271ae7f77e2269806272c68e6df9945145c",
+        "bytes": 229190
+      },
+      "numeric_metadata": {
+        "version": "jpeg_mobile_pilot.v1",
+        "input_width": 8000,
+        "source": "stegoappdb",
+        "model": "J2",
+        "schema_sha256": "c333761e1add649503b07dfa1c0b020f12590e73477c074c38238059fea2aeda",
+        "feature_fingerprint": "b6be4234fcf275eb55c665b5febf68a626afec6e212bef196c62ac11369f4bea",
+        "feature_version": "jpeg_dctr_luminance.v1",
+        "learners": 101,
+        "seed": 42,
+        "parameter": 100,
+        "d_sub": 100
+      },
+      "feature_count": 8000,
+      "feature_version": "jpeg_dctr_luminance.v1",
+      "feature_schema": {
+        "sha256": "c133cf8ad28a86f1f17a2fdb12bdb66208658ccc2ee879ba691fa57d242e2f75",
+        "bytes": 56919
+      },
+      "feature_order": "insertion_order_then_c_order_float32",
+      "decoder_profile": "jpeglib 1.0.2 / libjpeg 6b native luminance DCT + Sealwatch 2026.6 DCTR",
+      "supported_parameters": {
+        "format": "JPEG",
+        "bit_depth": 8,
+        "colorspaces": [
+          "JCS_GRAYSCALE",
+          "JCS_YCbCr"
+        ],
+        "min_dimension": 24,
+        "max_pixels": 16000000,
+        "evaluated_source": "stegoappdb",
+        "evaluated_ijg_qf": [
+          90
+        ]
+      },
+      "runtime": {
+        "python_minor": "3.11",
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.17.1",
+          "pillow": "13.0.0",
+          "sealwatch": "2026.6",
+          "jpeglib": "1.0.2"
+        }
+      },
+      "fit_scope": "stegoappdb specialized JPEG",
+      "limitations": [
+        "Research JPEG profile. A matching JPEG header does not establish source identity.",
+        "The simultaneous conservative JPEG working points lack calibration support.",
+        "The ensemble scores are uncalibrated; evaluation covered internal development cohorts."
+      ],
+      "history": {
+        "report": "reports/training/stage_7_3_2/report.md",
+        "freeze": "runs/training/s732-jpeg/stegoappdb_J2_frozen.json",
+        "schema_source": "reports/training/stage_7_4_2/export_bundles.json"
+      },
+      "historical_thresholds": {
+        "path": "reports/training/stage_7_3_2/calibration_thresholds.json",
+        "sha256": "582640db2d33b77a59d4e0d07f57462389c6c039ad737878b0d2e1fad5921c0d",
+        "bytes": 109978
+      },
+      "historical_working_points": {
+        "fld_vote/empirical_05": {
+          "threshold": 0.009900990099009901,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/conservative_05": {
+          "threshold": 0.4455445544554456,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_vote/empirical_01": {
+          "threshold": 0.46534653465346537,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_vote/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        },
+        "fld_margin/empirical_05": {
+          "threshold": -0.2792422639407196,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/conservative_05": {
+          "threshold": 1.5146877212137202,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.05
+        },
+        "fld_margin/empirical_01": {
+          "threshold": 1.5635919373867886,
+          "mode": "score",
+          "comparison": ">=",
+          "status": "estimated",
+          "target_fpr": 0.01
+        },
+        "fld_margin/conservative_01": {
+          "threshold": null,
+          "mode": "always_negative",
+          "comparison": ">=",
+          "status": "insufficient_calibration_support",
+          "target_fpr": 0.01
+        }
+      }
+    }
+  },
+  "manifest": {
+    "sha256": "3725d3e4b9f35030090f0e11ebb33f2481775bd925010deca485f8aab6d64db9",
+    "bytes": 1416
+  }
+}

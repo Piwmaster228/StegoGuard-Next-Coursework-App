@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "model_id": "S2_main_seed42",
+  "model_sha256": "6e5cba359d5fdef1d435ee3244494562bc5f9e6c628faa6f6b542c0e1eaae603",
+  "feature_version": "srmq1.sealwatch_2026_6_rust.v1",
+  "decoder_profile": "Pillow 13.0.0 native PNG L, uint8 512x512 + Sealwatch 2026.6 Rust SRMQ1",
+  "runtime": {
+    "python_minor": "3.11",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "sealwatch": "2026.6"
+    }
+  },
+  "fit_scope": "Pentimento grayscale PNG, HILL/HUGO; 6790 Train pairs",
+  "limitations": [
+    "The source is unverified. Historical support covers Pentimento grayscale PNG with HILL/HUGO.",
+    "Sensitivity was low for HILL and HUGO at 0.05 bpp on internal Evaluation.",
+    "The ensemble scores are uncalibrated; the working points are preliminary."
+  ],
+  "modes": {
+    "standard": {
+      "point": "spatial.margin.conservative_05",
+      "score_type": "fld_margin",
+      "target_fpr": 0.05,
+      "historical_status": "estimated",
+      "unavailable_reason": null,
+      "calibration_support": "conditional_conservative"
+    },
+    "research": {
+      "point": "spatial.vote.empirical_05",
+      "score_type": "fld_vote",
+      "target_fpr": 0.05,
+      "historical_status": "estimated",
+      "unavailable_reason": null,
+      "calibration_support": "empirical_research"
+    },
+    "strict": {
+      "point": "spatial.margin.conservative_01",
+      "score_type": "fld_margin",
+      "target_fpr": 0.01,
+      "historical_status": "degenerate_on_calibration",
+      "unavailable_reason": "strict_point_unavailable_zero_evaluation_tp",
+      "calibration_support": "no_useful_strict_point"
+    }
+  },
+  "applicable_headers": []
+}

@@ -1,0 +1,2 @@
+# Preserve exact runtime and model bytes on checkout.
+* -text

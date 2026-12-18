@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "points": {
+    "spatial.margin.conservative_05": {
+      "target_fpr": 0.05,
+      "alpha": 0.05,
+      "cover": 400,
+      "stego": 400,
+      "comparison": ">=",
+      "threshold_method": "one_sided_binomial_cover_order_statistic",
+      "mode": "score",
+      "threshold": 0.7655759369989491,
+      "allowed_fp": 12,
+      "fpr": 0.03,
+      "tpr": 0.1675,
+      "calibration_fp": 12,
+      "binomial_upper_at_observed_fp": 0.048153921022226064,
+      "pointwise_budget_supported": true,
+      "score_type": "fld_margin",
+      "calibration_manifest_sha256": "aaec043a536869e5380daefce7461a09bf94f365b159b088bcabb05187fea4b6",
+      "status": "estimated"
+    },
+    "spatial.vote.empirical_05": {
+      "score_type": "fld_vote",
+      "comparison": ">=",
+      "target_fpr": 0.05,
+      "cover": 400,
+      "stego": 400,
+      "mode": "score",
+      "threshold": 0.8613861386138614,
+      "allowed_fp": 20,
+      "fpr": 0.05,
+      "tpr": 0.3475,
+      "all_negative": false,
+      "calibration_fp": 20,
+      "binomial_upper_at_observed_fp": 0.07182859004603481,
+      "threshold_method": "empirical_calibration_FPR",
+      "calibration_manifest_sha256": "aaec043a536869e5380daefce7461a09bf94f365b159b088bcabb05187fea4b6",
+      "status": "estimated"
+    },
+    "spatial.margin.conservative_01": {
+      "target_fpr": 0.01,
+      "alpha": 0.05,
+      "cover": 400,
+      "stego": 400,
+      "comparison": ">=",
+      "threshold_method": "one_sided_binomial_cover_order_statistic",
+      "mode": "score",
+      "threshold": 2.8399584179207764,
+      "allowed_fp": 0,
+      "fpr": 0.0,
+      "tpr": 0.0,
+      "calibration_fp": 0,
+      "binomial_upper_at_observed_fp": 0.007461355528799601,
+      "pointwise_budget_supported": true,
+      "score_type": "fld_margin",
+      "calibration_manifest_sha256": "aaec043a536869e5380daefce7461a09bf94f365b159b088bcabb05187fea4b6",
+      "status": "degenerate_on_calibration"
+    }
+  }
+}
